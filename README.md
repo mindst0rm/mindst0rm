@@ -5,7 +5,7 @@
 
 Большая часть кода закрыта, поэтому у таких проектов ниже нет ссылок. Открытые репозитории закреплены внизу профиля.
 
-Открыт к предложениям о работе. Сайт: [m1ndst0rm.space](https://m1ndst0rm.space)
+Открыт к предложениям о работе. Сайт: [m1ndst0rm.space](https://m1ndst0rm.space), Telegram: [@m1ndst0rm](https://t.me/m1ndst0rm)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/02-features-dark.svg">
