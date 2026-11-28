@@ -1,0 +1,36 @@
+{
+  "login": "mindst0rm",
+  "brand": "m1ndst0rm",
+  "name": "Костя Попов",
+  "role": "Full-stack разработчик, Пермь",
+  "tagline": "Сети, бэкенд и Telegram Mini Apps",
+  "utc_offset": 5,
+  "tz_label": "время пермское (UTC+5)",
+  "heatmap_start": "2026-11-01",
+  "extra_repos": ["bd-sport-perm/ai_agent_sports"],
+  "exclude_langs": ["HTML", "CSS", "SCSS", "Handlebars", "Mako", "Dockerfile", "Makefile", "CMake", "Inno Setup", "Jupyter Notebook"],
+  "features": [
+    "VPN-стек на AmneziaWG 2.0 и Mihomo, узлы в России и Латвии",
+    "Биллинг на Go, кабинет и Telegram Mini App на React",
+    "Клиенты для Android, Windows и iOS на базе amneziawg",
+    "Ассистент на FastAPI с памятью на графе и клиентом на Expo",
+    "Моды и лаунчер для Яндекс Музыки на C# и Objective-C++"
+  ],
+  "tech_pins": ["AmneziaWG", "Mihomo", "FastAPI", "React", "Expo", "Three.js", "Docker", "Telegram"],
+  "logos": [
+    ["go", "Go"], ["python", "Python"], ["typescript", "TypeScript"], ["react", "React"],
+    ["vuedotjs", "Vue.js"], ["nodedotjs", "Node.js"], ["fastapi", "FastAPI"], ["postgresql", "PostgreSQL"],
+    ["docker", "Docker"], ["wireguard", "WireGuard"], ["telegram", "Telegram"], ["threedotjs", "Three.js"],
+    ["blender", "Blender"], ["expo", "Expo"], ["rust", "Rust"], ["dotnet", ".NET"]
+  ],
+  "projects": [
+    {"repo": "liza-v2", "desc": "Лиза v2: ассистент с бэкендом на FastAPI, памятью на графе и клиентом на Expo", "stack": "Python, TypeScript"},
+    {"repo": "m1ndst0rm-vpn", "desc": "VPN-сервис: биллинг на Go, кабинет и Mini App на React, клиенты для Android, Windows и iOS на базе amneziawg", "stack": "Go, TypeScript, React"},
+    {"repo": "digital-human-studio", "desc": "Цифровые люди: рантайм на Three.js и пайплайн на Blender и MPFB", "stack": "JavaScript, Python"},
+    {"repo": "fitness-mini-app", "desc": "Telegram-бот и Mini App для фитнес-магазина ProMedvedev Club", "stack": "TypeScript"},
+    {"repo": "FckLimits", "desc": "iOS dylib для Яндекс Музыки, подменяет треки внутри приложения", "stack": "Objective-C++, Java"},
+    {"repo": "amnezia-vpn-advanced", "desc": "VPN-стек на AmneziaWG 2.0 и Mihomo с узлами в России и Латвии", "stack": "Python, JavaScript, Shell"},
+    {"repo": "yamusic-launcher", "desc": "Лаунчер для Windows: ставит, обновляет и запускает модифицированный клиент Яндекс Музыки", "stack": "C#, C++"},
+    {"repo": "awg-wg-ui-bridge", "desc": "Объединяет подсети AmneziaWG и WireGuard в Docker-контейнерах", "stack": "JavaScript, Shell"}
+  ]
+}

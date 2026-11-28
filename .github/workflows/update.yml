@@ -1,0 +1,51 @@
+name: Обновление профиля
+
+on:
+  schedule:
+    - cron: '17 21 * * *'   # 02:17 по Перми
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'profile.json'
+      - 'fonts/**'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Установить зависимости
+        run: pip install -r scripts/requirements.txt
+
+      - name: Сгенерировать SVG
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          AUTHOR_EMAILS: ${{ secrets.AUTHOR_EMAILS }}
+        run: python scripts/generate.py
+
+      - name: Закоммитить изменения
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Изменений нет"
+          else
+            git commit -m "Обновить данные профиля"
+            git push
+          fi
