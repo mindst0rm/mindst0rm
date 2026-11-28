@@ -91,7 +91,7 @@ def is_mine(c: dict) -> bool:
 def collect() -> dict:
     now = datetime.now(TZ)
     repos = paged('/user/repos', {'affiliation': 'owner', 'visibility': 'all'})
-    own = [r for r in repos if not r['fork']]
+    own = [r for r in repos if not r['fork'] and r['name'].lower() != LOGIN.lower()]  # без репозитория профиля
     forks = [r for r in repos if r['fork']]
 
     commits: dict[str, tuple[str, datetime]] = {}
